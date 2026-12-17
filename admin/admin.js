@@ -3,7 +3,7 @@ import { CONFIG } from "../config.js";
 
 const $app = document.getElementById("app");
 const configured = !CONFIG.SUPABASE_URL.startsWith("PASTE");
-const sb = configured ? createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_KEY) : null;
+const sb = configured ? createClient(new URL(CONFIG.SUPABASE_URL.trim()).origin, CONFIG.SUPABASE_KEY.trim()) : null;
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const pad = (n) => String(n).padStart(2, "0");
 const ymd = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;

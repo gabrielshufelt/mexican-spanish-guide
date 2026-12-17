@@ -2,7 +2,7 @@ import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js
 import { CONFIG } from "./config.js";
 
 const configured = !CONFIG.SUPABASE_URL.startsWith("PASTE");
-const sb = configured ? createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_KEY) : null;
+const sb = configured ? createClient(new URL(CONFIG.SUPABASE_URL.trim()).origin, CONFIG.SUPABASE_KEY.trim()) : null;
 const $app = document.getElementById("app");
 const LS_STATE = "apapachos-state";
 const LS_INTRO = "apapachos-intro";
