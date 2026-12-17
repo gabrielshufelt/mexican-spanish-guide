@@ -1,5 +1,5 @@
 import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
-import { CONFIG } from "../config.js";
+import { CONFIG } from "../config.js?v=3";
 
 const $app = document.getElementById("app");
 const configured = !CONFIG.SUPABASE_URL.startsWith("PASTE");

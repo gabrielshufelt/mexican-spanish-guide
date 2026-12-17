@@ -1,5 +1,5 @@
 import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
-import { CONFIG } from "./config.js";
+import { CONFIG } from "./config.js?v=3";
 
 const configured = !CONFIG.SUPABASE_URL.startsWith("PASTE");
 const sb = configured ? createClient(new URL(CONFIG.SUPABASE_URL.trim()).origin, CONFIG.SUPABASE_KEY.trim()) : null;
