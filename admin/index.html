@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Apapachos · Admin</title>
+  <link rel="icon" href="../icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .wrap { max-width: 760px; }
+    .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    @media (max-width: 560px) { .grid4 { grid-template-columns: repeat(2, 1fr); } }
+    .grid4 .card { margin: 0; padding: 14px; }
+    .grid4 b { display: block; font: 800 28px var(--display); color: var(--ink); }
+    .grid4 span { font-size: 13px; color: var(--muted); font-weight: 700; }
+    .chart { position: relative; }
+    .chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+    .tip { position: absolute; pointer-events: none; max-width: 100%; white-space: normal; background: var(--ink); color: #fff; font-size: 13px; font-weight: 700; padding: 6px 10px; border-radius: 10px; transform: translate(-50%, -110%); text-align: center; }
+    .msg { display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+    .msg:last-child { border-bottom: 0; }
+    .msg p { margin: 0; white-space: pre-wrap; flex: 1; }
+    .msg .meta { font-size: 13px; color: var(--muted); font-weight: 700; white-space: nowrap; }
+    .x { border: 0; background: var(--pink-soft); color: var(--pink); border-radius: 99px; padding: 6px 12px; font: 800 13px var(--body); cursor: pointer; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+    .row > div { flex: 1 1 200px; min-width: 0; }
+    .row > div.addc { flex: 0 0 auto; }
+    .row .btn { width: auto; padding: 14px 30px; }
+    .status { display: inline-flex; align-items: center; gap: 6px; font-weight: 800; }
+    table.sr { position: absolute; left: -9999px; }
+  </style>
+</head>
+<body>
+  <div class="picado"></div>
+  <main class="wrap" id="app"><p class="center muted" style="margin-top:40vh">Loading…</p></main>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>
